@@ -1,0 +1,17 @@
+
+
+<div class="row">
+    <div class="col-md-6 mb-5 mb-md-0">
+        <app-todo-form
+        [getEditObj]="editTodoObj"
+        (emitUpdateTodo)="getUpdateTodo($event)"
+        (emitNewTodo)="getNewTodo($event)"
+        ></app-todo-form>
+    </div>
+    <div class="col-md-6">
+        <app-todo-list 
+        (emitEditTodo)="getEditTodo($event)"
+        (emitRemoveId)="getRemoveId($event)"
+        [getTodo]="todoArr"></app-todo-list>
+    </div>
+</div>
